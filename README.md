@@ -1,7 +1,7 @@
-# 💫 Bhawin | Fullstack Developer
+# ⚜️ Bhawin ⚜️ | Fullstack Developer
 
-👋 Hey there!
-I’m Bhawin, a first-year CSE student who enjoys building AI projects and hackathon demos. I learn by experimenting, breaking things, and fixing them. Currently exploring AI deployment and web development.
+👋 Hey there!<br>
+I’m Bhawin, a first-year CSE student who enjoys building AI projects and hackathon demos. I learn by experimenting, breaking things, and fixing them. Currently exploring AI deployment and web development.<br>
 🔭 I’m currently working on AnimGen AI – text-to-animation for education<br>👯 I’m looking to collaborate on AI projects, hackathons, and open-source<br>🤝 I’m looking for help with scaling AI projects, deployment, and full-stack web development<br>🌱 I’m currently learning AI, deployment, and web development<br>💬 Ask me about AI projects, hackathons, and web development<br>📫 How to reach me: 📧 bhawinhaldekar48@gmail.com<br> • 🔗 https://www.linkedin.com/in/bhawin-haldekar-743b91343/<br>⚡ Fun fact: I learn faster by breaking things than by reading docs
 
 
